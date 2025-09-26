@@ -14,3 +14,6 @@ Open `index.html` in your browser. No build tools required.
 - HTML
 - CSS
 - JavaScript (DOM)
+
+  ## Live demo link
+  - https://dt01counterapp.netlify.app/
